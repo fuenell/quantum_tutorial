@@ -1,0 +1,6 @@
+component MyPlayer
+{
+	FPVector3 color;
+}
+
+signal OnCollisionPlayerHitItem(TriggerInfo2D info, MyPlayer* myPlayer, MyItem* myItem);

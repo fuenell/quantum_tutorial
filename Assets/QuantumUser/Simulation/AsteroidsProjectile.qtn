@@ -1,0 +1,9 @@
+component AsteroidsProjectile
+{
+    FP TTL; // 남은 시간
+    EntityRef Owner;    // 소유주
+    AssetRef<AsteroidsProjectileConfig> ProjectileConfig;   // 발사체 설정
+}
+
+// 발사 이벤트?
+signal AsteroidsShipShoot(EntityRef owner, FPVector2 spawnPosition, AssetRef<EntityPrototype> projectilePrototype);
